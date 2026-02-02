@@ -29,6 +29,15 @@ Here is an example unit test for the lock:
     ASSERT_EQ("OPEN", cl.status);
 
 */
+
+
+/*
+llvm-g++ -std=c++20 -fsanitize=address,undefined state_unsanitized.cpp -o solution
+
+This solution has a lot of raw pointer usage, an asan build is supposed to reveal
+problems with the code
+
+*/
 #include <cassert>
 #include <functional>
 #include <iostream>

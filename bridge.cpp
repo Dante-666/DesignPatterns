@@ -9,6 +9,8 @@ using namespace std;
 class RenderImpl
 {
 public:
+    // destructor must be virtual and declared for pure class
+    // otherwise it will throw linker errors
     virtual ~RenderImpl() = default;
     virtual void drawPoint(int x, int y, string color) = 0;
 };
